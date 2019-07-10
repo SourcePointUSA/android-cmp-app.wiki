@@ -1,8 +1,6 @@
 # Message Set up
 In this guide we assume you've your message already setup on Sourcepoint's portal.
-
-[PORTAL PICTURE HERE]
-
+![Image Setup](https://github.com/SourcePointUSA/android-cmp-app/blob/master/wiki/img/message_setup.png)
 The steps are similar for both bottom or top messages.
 
 # Rendering the webview
@@ -16,8 +14,7 @@ For our guide, we'll manage the WebView manually. We need to:
 2. if the user clicks on "show options" we need to resize the webview to take the fullscreen so we can show the privacy manager properly
 3. remove the webview when it's no longer needed (`onInteractionComplete` or when the activity is pausing)
 
-[PICTURE WITH THE WORKFLOW]
-
+![Workflow](https://github.com/SourcePointUSA/android-cmp-app/blob/master/wiki/img/android_workflow.png)
 Which translates into:
 ```java
 ConsentLib.newBuilder(22, "mobile.demo", this)
