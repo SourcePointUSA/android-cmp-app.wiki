@@ -5,6 +5,7 @@ Sourcepoint's endpoints allow for consent information to be retrieved programati
 You can do that by mutating the consent action object before we send the action to our endpoints. When building the SDK, call the method `setOnBeforeSendingConsent` passing a callback like the example below:
 
 ```java
+GDPRConsentLib.newBuilder(accountId, propertyName, propertyId, pmId, this)
 // other .set methods
 .setOnBeforeSendingConsent((action, done) -> {
     HashMap<String, String> pubData = new HashMap<>();
@@ -12,6 +13,7 @@ You can do that by mutating the consent action object before we send the action 
     action.setPubData(pubData);
     done.post(action);
 })
+.build()
 ```
 
 _Notice:_ Since everything happens asynchronously, it's important to call the `done.post(action)` to "notify" the SDK it can send the request to the server.
