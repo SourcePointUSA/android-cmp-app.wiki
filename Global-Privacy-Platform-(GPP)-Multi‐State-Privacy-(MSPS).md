@@ -1,4 +1,3 @@
-## Description
 The IAB Tech Lab's Global Privacy Platform's (GPP) Multi-State Privacy String (MSPS) is a signal that notifies downstream partners that participating publishers have provided end-users with specific notice and choice over data processing activities on their properties.
 
 Your organization will need to configure the following attributes as part of the GPP config:
